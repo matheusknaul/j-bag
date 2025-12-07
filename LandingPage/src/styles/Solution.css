@@ -1,0 +1,131 @@
+.solution-section {
+    background-color: var(--base2);
+    /* Slightly darker background for contrast */
+}
+
+.solution-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-3xl);
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+    .solution-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.solution-headline {
+    font-size: 1.75rem;
+    color: var(--base02);
+    margin-bottom: var(--spacing-md);
+}
+
+.solution-text {
+    font-size: 1.1rem;
+    color: var(--base00);
+    margin-bottom: var(--spacing-lg);
+}
+
+.solution-list {
+    list-style: none;
+    padding: 0;
+}
+
+.solution-list li {
+    position: relative;
+    padding-left: 1.5rem;
+    margin-bottom: var(--spacing-sm);
+    color: var(--base01);
+}
+
+.solution-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--green);
+    font-weight: bold;
+}
+
+/* App Mockup */
+.app-mockup {
+    background-color: var(--base3);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-lg);
+    display: flex;
+    height: 300px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.app-sidebar {
+    width: 120px;
+    background-color: var(--base2);
+    border-right: 1px solid var(--border-color);
+    padding: var(--spacing-md);
+}
+
+.sidebar-item {
+    font-size: 0.8rem;
+    color: var(--base01);
+    margin-bottom: var(--spacing-sm);
+    cursor: pointer;
+}
+
+.sidebar-item.active {
+    color: var(--blue);
+    font-weight: 600;
+}
+
+.app-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.app-toolbar {
+    padding: var(--spacing-sm) var(--spacing-md);
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    background-color: var(--base3);
+}
+
+.method-badge {
+    font-size: 0.7rem;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.method-badge.get {
+    background-color: var(--green);
+    color: white;
+}
+
+.url-bar {
+    flex: 1;
+    background-color: var(--base2);
+    border-radius: 4px;
+    padding: 4px 8px;
+    font-size: 0.8rem;
+    color: var(--base00);
+}
+
+.btn-sm {
+    background-color: var(--blue);
+    color: white;
+    font-size: 0.75rem;
+    padding: 4px 12px;
+    border-radius: 4px;
+}
+
+.app-editor {
+    padding: var(--spacing-md);
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    color: var(--base00);
+    background-color: var(--base3);
+    flex: 1;
+}

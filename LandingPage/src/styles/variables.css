@@ -1,0 +1,48 @@
+:root {
+    /* Solarized Light Palette */
+    --base3: #fdf6e3;
+    --base2: #eee8d5;
+    --base1: #93a1a1;
+    --base0: #839496;
+    --base00: #657b83;
+    --base01: #586e75;
+    --base02: #073642;
+    --cyan: #2aa198;
+    --blue: #268bd2;
+    --green: #859900;
+    --red: #dc322f;
+    --orange: #cb4b16;
+    --violet: #6c71c4;
+    --magenta: #d33682;
+    --yellow: #b58900;
+
+    /* Semantic Colors */
+    --bg-primary: var(--base3);
+    --bg-secondary: var(--base2);
+    --text-primary: var(--base00);
+    --text-secondary: var(--base01);
+    --text-tertiary: var(--base1);
+    --border-color: var(--base2);
+    --accent-primary: var(--cyan);
+    --accent-secondary: var(--blue);
+    --link-color: var(--blue);
+
+    /* Typography */
+    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    --font-mono: 'JetBrains Mono', 'Fira Code', source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+
+    /* Spacing */
+    --spacing-xs: 0.25rem;
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 1.5rem;
+    --spacing-xl: 2rem;
+    --spacing-2xl: 3rem;
+    --spacing-3xl: 4rem;
+
+    /* Borders */
+    --border-radius-sm: 4px;
+    --border-radius-md: 6px;
+    --border-radius-lg: 8px;
+    --border-width: 1px;
+}

@@ -1,0 +1,43 @@
+﻿@page "/"
+@using Core.Entities
+
+<PageTitle>Home</PageTitle>
+
+<h1>Hello, world! @Message @time</h1>
+
+<button @onclick="setMessage">Set Message</button>
+
+<div>
+    @time
+</div
+
+
+<div>
+    @UserDetails
+</div>
+
+@code {
+        string Message { get; set; }
+
+        void setMessage()
+        {
+            Message = "Hello from code block";
+            var html = "<p>This is a paragraph</p>";
+            var user = new User { Name = "John Doe", Email = "aa" };
+        }
+}
+
+
+
+@code {
+    RenderFragment time = @<p>@DateTime.Now.ToLongTimeString()</p>;
+}
+
+@code{
+
+        RenderFragment<User> UserDetails = user =>@<div>
+        <h3>@user.Name</h3>
+		<p>Email: @user.Email</p>
+        </div>;
+}
+

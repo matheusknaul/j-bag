@@ -1,0 +1,55 @@
+.problem-section {
+    background-color: var(--base3);
+}
+
+.section-header {
+    margin-bottom: var(--spacing-3xl);
+}
+
+.section-title {
+    font-size: 2rem;
+    color: var(--base02);
+    margin-bottom: var(--spacing-sm);
+}
+
+.section-subtitle {
+    font-size: 1.1rem;
+    color: var(--base01);
+}
+
+.problem-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--spacing-xl);
+}
+
+.problem-card {
+    background-color: var(--base3);
+    border: 1px solid var(--border-color);
+    padding: var(--spacing-xl);
+    border-radius: var(--border-radius-lg);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.problem-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border-color: var(--base1);
+}
+
+.icon-wrapper {
+    color: var(--accent-secondary);
+    margin-bottom: var(--spacing-md);
+}
+
+.card-title {
+    font-size: 1.1rem;
+    color: var(--base02);
+    margin-bottom: var(--spacing-sm);
+}
+
+.card-description {
+    font-size: 0.95rem;
+    color: var(--base00);
+    line-height: 1.6;
+    margin-bottom: 0;
+}

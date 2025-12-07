@@ -1,0 +1,25 @@
+﻿@using Application.Models
+@using Core.Entities
+
+<div class="json-item @(ItemUI.IsSelected ? "selected" : "")"
+     @onclick="OnClick">
+
+    <p class="json-item-title">@ItemUI.Domain.Name</p>
+
+    <pre class="json-item-json">
+@ItemUI.Domain.JsonContent
+    </pre>
+
+</div>
+
+@code {
+    [Parameter] public ItemUI ItemUI { get; set; }
+
+    // Notifica o componente pai quando clicado
+    [Parameter] public EventCallback<ItemUI> OnSelected { get; set; }
+
+    private Task OnClick()
+    {
+        return OnSelected.InvokeAsync(ItemUI);
+    }
+}

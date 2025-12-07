@@ -1,0 +1,291 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Desenvolvimento\\JBag\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|c:\\desenvolvimento\\jbag\\application\\application\\components\\jsonwallet.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|solutionrelative:application\\application\\components\\jsonwallet.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|c:\\desenvolvimento\\jbag\\application\\application\\models\\itemui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|solutionrelative:application\\application\\models\\itemui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7375074-AF5F-4E72-A05B-914DABD4BA68}|Core\\Core\\Core.csproj|c:\\desenvolvimento\\jbag\\core\\core\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7375074-AF5F-4E72-A05B-914DABD4BA68}|Core\\Core\\Core.csproj|solutionrelative:core\\core\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7375074-AF5F-4E72-A05B-914DABD4BA68}|Core\\Core\\Core.csproj|c:\\desenvolvimento\\jbag\\core\\core\\entities\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7375074-AF5F-4E72-A05B-914DABD4BA68}|Core\\Core\\Core.csproj|solutionrelative:core\\core\\entities\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|c:\\desenvolvimento\\jbag\\application\\application\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|solutionrelative:application\\application\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|c:\\desenvolvimento\\jbag\\application\\application\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|solutionrelative:application\\application\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|c:\\desenvolvimento\\jbag\\application\\application\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|solutionrelative:application\\application\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|c:\\desenvolvimento\\jbag\\application\\application\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|solutionrelative:application\\application\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|c:\\desenvolvimento\\jbag\\application\\application\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|solutionrelative:application\\application\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|c:\\desenvolvimento\\jbag\\application\\application\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|solutionrelative:application\\application\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|c:\\desenvolvimento\\jbag\\application\\application\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|solutionrelative:application\\application\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|c:\\desenvolvimento\\jbag\\application\\application\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|solutionrelative:application\\application\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|c:\\desenvolvimento\\jbag\\application\\application\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|solutionrelative:application\\application\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|c:\\desenvolvimento\\jbag\\application\\application\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|solutionrelative:application\\application\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|c:\\desenvolvimento\\jbag\\application\\application\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BE8E36F2-ABD2-4712-A560-EE0778D87C8A}|Application\\Application\\Application.csproj|solutionrelative:application\\application\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JsonWallet.razor",
+              "DocumentMoniker": "C:\\Desenvolvimento\\JBag\\Application\\Application\\Components\\JsonWallet.razor",
+              "RelativeDocumentMoniker": "Application\\Application\\Components\\JsonWallet.razor",
+              "ToolTip": "C:\\Desenvolvimento\\JBag\\Application\\Application\\Components\\JsonWallet.razor",
+              "RelativeToolTip": "Application\\Application\\Components\\JsonWallet.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T21:24:24.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ItemUI.cs",
+              "DocumentMoniker": "C:\\Desenvolvimento\\JBag\\Application\\Application\\Models\\ItemUI.cs",
+              "RelativeDocumentMoniker": "Application\\Application\\Models\\ItemUI.cs",
+              "ToolTip": "C:\\Desenvolvimento\\JBag\\Application\\Application\\Models\\ItemUI.cs",
+              "RelativeToolTip": "Application\\Application\\Models\\ItemUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T20:46:25.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Desenvolvimento\\JBag\\Core\\Core\\Entities\\Item.cs",
+              "RelativeDocumentMoniker": "Core\\Core\\Entities\\Item.cs",
+              "ToolTip": "C:\\Desenvolvimento\\JBag\\Core\\Core\\Entities\\Item.cs",
+              "RelativeToolTip": "Core\\Core\\Entities\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T20:31:16.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Desenvolvimento\\JBag\\Application\\Application\\App.razor",
+              "RelativeDocumentMoniker": "Application\\Application\\App.razor",
+              "ToolTip": "C:\\Desenvolvimento\\JBag\\Application\\Application\\App.razor",
+              "RelativeToolTip": "Application\\Application\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T20:29:19.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Counter.razor",
+              "DocumentMoniker": "C:\\Desenvolvimento\\JBag\\Application\\Application\\Pages\\Counter.razor",
+              "RelativeDocumentMoniker": "Application\\Application\\Pages\\Counter.razor",
+              "ToolTip": "C:\\Desenvolvimento\\JBag\\Application\\Application\\Pages\\Counter.razor",
+              "RelativeToolTip": "Application\\Application\\Pages\\Counter.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T18:53:04.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Desenvolvimento\\JBag\\Application\\Application\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Application\\Application\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Desenvolvimento\\JBag\\Application\\Application\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Application\\Application\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-06T20:19:52.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "app.css",
+              "DocumentMoniker": "C:\\Desenvolvimento\\JBag\\Application\\Application\\wwwroot\\css\\app.css",
+              "RelativeDocumentMoniker": "Application\\Application\\wwwroot\\css\\app.css",
+              "ToolTip": "C:\\Desenvolvimento\\JBag\\Application\\Application\\wwwroot\\css\\app.css",
+              "RelativeToolTip": "Application\\Application\\wwwroot\\css\\app.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-06T20:19:47.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Desenvolvimento\\JBag\\Application\\Application\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "Application\\Application\\wwwroot\\index.html",
+              "ToolTip": "C:\\Desenvolvimento\\JBag\\Application\\Application\\wwwroot\\index.html",
+              "RelativeToolTip": "Application\\Application\\wwwroot\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-06T20:19:43.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Desenvolvimento\\JBag\\Application\\Application\\Program.cs",
+              "RelativeDocumentMoniker": "Application\\Application\\Program.cs",
+              "ToolTip": "C:\\Desenvolvimento\\JBag\\Application\\Application\\Program.cs",
+              "RelativeToolTip": "Application\\Application\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T20:15:32.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Desenvolvimento\\JBag\\Application\\Application\\_Imports.razor",
+              "RelativeDocumentMoniker": "Application\\Application\\_Imports.razor",
+              "ToolTip": "C:\\Desenvolvimento\\JBag\\Application\\Application\\_Imports.razor",
+              "RelativeToolTip": "Application\\Application\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T19:22:00.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Desenvolvimento\\JBag\\Core\\Core\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Core\\Core\\Entities\\User.cs",
+              "ToolTip": "C:\\Desenvolvimento\\JBag\\Core\\Core\\Entities\\User.cs",
+              "RelativeToolTip": "Core\\Core\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T19:20:29.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Desenvolvimento\\JBag\\Application\\Application\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "Application\\Application\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Desenvolvimento\\JBag\\Application\\Application\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "Application\\Application\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T18:53:20.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Desenvolvimento\\JBag\\Application\\Application\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Application\\Application\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Desenvolvimento\\JBag\\Application\\Application\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Application\\Application\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T18:53:16.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Weather.razor",
+              "DocumentMoniker": "C:\\Desenvolvimento\\JBag\\Application\\Application\\Pages\\Weather.razor",
+              "RelativeDocumentMoniker": "Application\\Application\\Pages\\Weather.razor",
+              "ToolTip": "C:\\Desenvolvimento\\JBag\\Application\\Application\\Pages\\Weather.razor",
+              "RelativeToolTip": "Application\\Application\\Pages\\Weather.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T18:53:06.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Desenvolvimento\\JBag\\Application\\Application\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "Application\\Application\\Pages\\Home.razor",
+              "ToolTip": "C:\\Desenvolvimento\\JBag\\Application\\Application\\Pages\\Home.razor",
+              "RelativeToolTip": "Application\\Application\\Pages\\Home.razor",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T18:53:03.302Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

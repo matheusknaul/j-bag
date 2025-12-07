@@ -1,0 +1,40 @@
+﻿@page "/wallet"
+@using Application.Models
+@using Core.Entities
+
+@foreach (var item in Wallet)
+{
+    <JsonItem @key="item" ItemUI="@item" OnSelected="SelectItem" />
+}
+
+@code {
+    List<ItemUI> Wallet = new List<ItemUI>
+    {
+        new ItemUI {
+            Domain = new Item {
+                Name = "Sample A",
+                JsonContent = "{ \"a\": 123 }"
+            }
+        },
+        new ItemUI {
+            Domain = new Item {
+                Name = "Sample B",
+                JsonContent = "{ \"b\": 456 }"
+            }
+        },
+        new ItemUI {
+            Domain = new Item {
+                Name = "Sample C",
+                JsonContent = "{ \"c\": 789 }"
+            }
+        },
+    };
+
+    void SelectItem(ItemUI selected)
+    {
+        foreach (var item in Wallet)
+            item.IsSelected = false;
+
+        selected.IsSelected = true;
+    }
+}

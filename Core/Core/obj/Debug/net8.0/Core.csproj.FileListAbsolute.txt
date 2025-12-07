@@ -1,0 +1,11 @@
+C:\Desenvolvimento\JBag\Core\Core\bin\Debug\net8.0\Core.deps.json
+C:\Desenvolvimento\JBag\Core\Core\bin\Debug\net8.0\Core.dll
+C:\Desenvolvimento\JBag\Core\Core\bin\Debug\net8.0\Core.pdb
+C:\Desenvolvimento\JBag\Core\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Desenvolvimento\JBag\Core\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+C:\Desenvolvimento\JBag\Core\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+C:\Desenvolvimento\JBag\Core\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+C:\Desenvolvimento\JBag\Core\Core\obj\Debug\net8.0\Core.dll
+C:\Desenvolvimento\JBag\Core\Core\obj\Debug\net8.0\refint\Core.dll
+C:\Desenvolvimento\JBag\Core\Core\obj\Debug\net8.0\Core.pdb
+C:\Desenvolvimento\JBag\Core\Core\obj\Debug\net8.0\ref\Core.dll

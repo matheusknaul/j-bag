@@ -1,0 +1,39 @@
+/* Ocultar apenas o JSON quando não selecionado */
+.json-item-json[b-mntjah5cqo] {
+    display: none;
+}
+
+.json-item.selected .json-item-json[b-mntjah5cqo] {
+    display: block;
+}
+
+.json-item[b-mntjah5cqo] {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.json-item:hover[b-mntjah5cqo] {
+    background: #f6f6f6;
+}
+
+.json-item.selected[b-mntjah5cqo] {
+    border-color: #007bff;
+    background: #e7f0ff;
+}
+
+.json-item-title[b-mntjah5cqo] {
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.json-item-json[b-mntjah5cqo] {
+    background: #fafafa;
+    padding: 8px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    white-space: pre-wrap;
+}

@@ -1,0 +1,120 @@
+.hero {
+    padding-top: var(--spacing-3xl);
+    padding-bottom: var(--spacing-3xl);
+}
+
+.hero-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-3xl);
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+    .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+}
+
+.hero-title {
+    font-size: 3rem;
+    letter-spacing: -0.03em;
+    color: var(--base02);
+    margin-bottom: var(--spacing-lg);
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    color: var(--base00);
+    margin-bottom: var(--spacing-xl);
+    max-width: 540px;
+}
+
+.hero-actions {
+    gap: var(--spacing-md);
+}
+
+.btn-cta {
+    background-color: var(--accent-secondary);
+    /* Blue */
+    color: var(--base3);
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--border-radius-md);
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.btn-cta:hover {
+    background-color: #1c6ca1;
+    /* Darker blue */
+}
+
+.btn-outline {
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--border-radius-md);
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.btn-outline:hover {
+    border-color: var(--base00);
+    background-color: var(--base2);
+}
+
+/* Mockup Styles */
+.json-editor-mockup {
+    background-color: var(--base3);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-lg);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    font-family: var(--font-mono);
+}
+
+.mockup-header {
+    background-color: var(--base2);
+    padding: var(--spacing-sm) var(--spacing-md);
+    gap: 6px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.dot.red {
+    background-color: var(--red);
+}
+
+.dot.yellow {
+    background-color: var(--yellow);
+}
+
+.dot.green {
+    background-color: var(--green);
+}
+
+.filename {
+    margin-left: var(--spacing-sm);
+    font-size: 0.8rem;
+    color: var(--base01);
+}
+
+.mockup-body {
+    padding: var(--spacing-lg);
+    color: var(--base00);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.mockup-body pre {
+    margin: 0;
+}

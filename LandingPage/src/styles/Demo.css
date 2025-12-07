@@ -1,0 +1,77 @@
+.demo-section {
+    background-color: var(--base2);
+}
+
+.demo-interface {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: var(--base3);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-lg);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.demo-toolbar {
+    padding: var(--spacing-md);
+    border-bottom: 1px solid var(--border-color);
+    background-color: var(--base2);
+}
+
+.endpoint-display {
+    background-color: var(--base3);
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: 1px solid var(--border-color);
+    gap: var(--spacing-sm);
+}
+
+.endpoint-url {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    color: var(--base00);
+}
+
+.demo-actions {
+    gap: var(--spacing-md);
+}
+
+.btn-icon {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+    color: var(--base01);
+    padding: 6px 12px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.btn-icon:hover {
+    background-color: var(--base3);
+    color: var(--base00);
+}
+
+.btn-primary-sm {
+    background-color: var(--accent-secondary);
+    color: white;
+    font-size: 0.85rem;
+    padding: 6px 16px;
+    border-radius: 4px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary-sm:hover {
+    background-color: #1c6ca1;
+}
+
+.demo-editor {
+    padding: var(--spacing-lg);
+    background-color: var(--base3);
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    color: var(--base00);
+    overflow-x: auto;
+}
